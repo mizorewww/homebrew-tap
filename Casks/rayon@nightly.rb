@@ -1,6 +1,6 @@
 cask "rayon@nightly" do
-  version "3.1-nightly.20261129.7e33bea"
-  sha256 "a43563339b5383469442dcaa738a4cfc75dee785d7702f36daaad8c7c4eb7a76"
+  version "3.1-nightly.20261129.0450e7d"
+  sha256 "70b1bed8904b2eeab953c076698267949d5e40c8133aaa003c58536123043220"
 
   url "https://github.com/mizorewww/Rayon/releases/download/nightly/Rayon-#{version}.dmg"
   name "Rayon"
