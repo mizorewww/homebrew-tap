@@ -1,6 +1,6 @@
 cask "rayon" do
-  version "3.2"
-  sha256 "0487c15d918620b424488ec3c8594012ee0fc116049ebd214f77e7aeda47d0d3"
+  version "3.2.1"
+  sha256 "80843116d80d5ba2d7f8355d9b8986b17e434903160e2f10170d48b5de2ff414"
 
   url "https://github.com/mizorewww/Rayon/releases/download/v#{version}/Rayon-#{version}.dmg"
   name "Rayon"
