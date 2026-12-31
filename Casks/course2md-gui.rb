@@ -1,6 +1,6 @@
 cask "course2md-gui" do
-  version "3.0.4"
-  sha256 "b2b3323352407a793da9703f082b637c8d47836d415fa4cf4ac8611be627852c"
+  version "3.0.5"
+  sha256 "c6c1fa389a5c8e66757ff5eaeb31f76b95575ecd647384a9e64d9740ee491b77"
 
   url "https://github.com/mizorewww/course2md/releases/download/v#{version}/course2md-gui-macos-arm64.dmg"
   name "course2md"
